@@ -178,7 +178,7 @@ export function simplificadaData(
         blockType: "imageText",
         title: s.title,
         image: media[s.image],
-        variant: s.variant,
+        variant: "image-bottom",
         content: s.content,
       })),
       { blockType: "richText", variant: "default", content: plan.request },

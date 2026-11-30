@@ -108,6 +108,19 @@ npm run import:wordpress -- cartilha --apply --actor-id 1 --target-label mir-loc
 
 ## Regularização Automática
 
+Nas quatro páginas de Regularização (Automática, Declaratória Simplificada,
+Declaratória e Comum), o importador monta todos os blocks Mídia e Texto com
+`variant: "image-bottom"`: texto acima e mídia abaixo, independentemente da
+posição encontrada no legado. Essa decisão foi padronizada em 30/11/2026, sem
+alterar o schema nem as opções disponíveis para edição manual no CMS.
+O ajuste vale para as próximas execuções; não altera páginas já gravadas por si só.
+As proteções de conflito do importador continuam ativas.
+
+Validação do ajuste: `npm run typecheck`, ESLint nos dois importadores e nos
+dois testes alterados, e
+`DISABLE_PAYLOAD_HMR=true node --import ./src/seeds/patch-os-userinfo.mjs --import tsx --test src/imports/regularizacao-automatica.test.ts src/imports/regularizacao-declaratoria-simplificada.test.ts src/imports/final-modalities.test.ts`.
+Todos passaram. Nenhum desvio de escopo; nenhuma importação no banco foi executada.
+
 Simular a importação:
 
 ```bash

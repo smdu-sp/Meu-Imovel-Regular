@@ -46,6 +46,11 @@ test("Simplificada snapshot preserves source requirements, nine assets and the c
     plan.topics.map((t) => t.variant),
     ["image-right", "image-left", "image-right"],
   );
+  assert.ok(
+    page.layout
+      .filter((block) => block.blockType === "imageText")
+      .every((block) => block.variant === "image-bottom"),
+  );
   const json = JSON.stringify(page);
   assert.doesNotMatch(
     json,

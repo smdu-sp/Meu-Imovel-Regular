@@ -171,7 +171,7 @@ export function complexData(
     blockType: "imageText",
     title: t.title,
     image: media[t.image],
-    variant: config.slug === "regularizacao-declaratoria" ? "image-bottom" : t.variant,
+    variant: "image-bottom",
     content: t.content,
   }));
   if (plan.requirements)
