@@ -2,10 +2,11 @@
 "use client";
 
 import Link from "next/link";
-import type { ReactNode } from "react";
+import { useState, type ReactNode } from "react";
 
 import { MediaBulkEditLabel } from "./MediaBulkEditLabel";
 import type { StandardIconName } from "../../domain/icons";
+import { endAdminSession } from "../../lib/payload/admin-logout";
 import { Icon } from "../ui/Icon";
 
 type NavItem = {
@@ -63,6 +64,40 @@ function NavSection({ children, label }: { children: ReactNode; label: string })
   );
 }
 
+function AdminLogout() {
+  const [pending, setPending] = useState(false);
+  const [error, setError] = useState("");
+
+  const handleLogout = async () => {
+    if (pending) return;
+    setPending(true);
+    setError("");
+
+    try {
+      await endAdminSession();
+      window.location.replace("/admin/login");
+    } catch {
+      setError("Não foi possível encerrar a sessão. Tente novamente.");
+      setPending(false);
+    }
+  };
+
+  return (
+    <>
+      <button
+        type="button"
+        className="nav-link link-danger"
+        disabled={pending}
+        onClick={handleLogout}
+      >
+        <Icon className="nav-link__icon" name="log-out" size="sm" tone="current" />
+        <span>{pending ? "Saindo..." : "Sair da conta"}</span>
+      </button>
+      {error && <p className="nav-logout-error" role="alert">{error}</p>}
+    </>
+  );
+}
+
 export const CustomNav: React.FC = () => {
   return (
     <aside className="modern-nav">
@@ -84,10 +119,7 @@ export const CustomNav: React.FC = () => {
       </NavSection>
 
       <div className="nav-footer">
-        <Link href="/admin/logout" className="nav-link link-danger">
-          <Icon className="nav-link__icon" name="log-out" size="sm" tone="current" />
-          <span>Sair da conta</span>
-        </Link>
+        <AdminLogout />
       </div>
     </aside>
   );

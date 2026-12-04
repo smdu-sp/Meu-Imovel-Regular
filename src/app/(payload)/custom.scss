@@ -107,6 +107,26 @@
     border-top: 1px solid var(--admin-sidebar-border);
     margin-top: auto;
     padding-top: 16px;
+
+    button.nav-link {
+      background: transparent;
+      border: 0;
+      cursor: pointer;
+      font-family: inherit;
+      text-align: left;
+      width: 100%;
+
+      &:disabled {
+        cursor: wait;
+        opacity: 0.7;
+      }
+    }
+
+    .nav-logout-error {
+      color: var(--state-error);
+      font-size: 0.8rem;
+      margin: 8px 12px 0;
+    }
   }
 
   .link-danger {
