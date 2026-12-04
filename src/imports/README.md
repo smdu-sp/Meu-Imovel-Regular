@@ -2,6 +2,8 @@
 
 Execute os comandos abaixo na raiz do projeto.
 
+Depois de converter o conteúdo, consulte o [guia do snapshot editorial](./snapshot/README.md) para versionar o pacote `.local/payload-snapshot/`, verificar seus arquivos e restaurá-lo em um banco novo sem os arquivos do WordPress. Não execute os importadores WordPress no destino que recebe esse pacote.
+
 ## Executar todas as importações
 
 Validar as dez páginas, Header e Footer sem conectar ao banco:

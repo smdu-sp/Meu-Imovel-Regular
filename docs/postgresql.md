@@ -19,13 +19,31 @@ adapter antigo e precisam ser substituidas.
    mecanismo `push` do Payload.
 3. Execute os seeds necessarios, por exemplo
    `NODE_ENV=development npm run seed:dev-admin` no Linux. Para conteudo de exemplo,
-   use `npm run seed:editorial`.
+   use `npm run seed:editorial`; para testar a restauracao do snapshot, mantenha as
+   collections e Globals editoriais vazios e nao execute esse seed.
 4. Valide acesso ao Admin, edicao, publicacao, relacionamentos e uploads.
 
 O repositorio ainda nao possui uma baseline integral de migrations. O backfill
 `20261005_000000_backfill_user_roles` usa a API do Payload e agora importa os tipos
 do PostgreSQL, mas nao cria tabelas e nao inicializa um banco vazio. Nao execute
 `payload migrate` como substituto da inicializacao acima.
+
+### Restaurar o conteudo editorial em outro ambiente
+
+O pacote versionavel `.local/payload-snapshot/` permite restaurar `pages`,
+`media`, `payload-folders`, `themes` e os Globals editoriais em outro PostgreSQL.
+Ele inclui copias dos arquivos de midia e dispensa `old-wordpress/` no destino.
+Antes de `--apply`, prepare o schema de desenvolvimento como acima, cadastre um
+Admin e use um banco sem conteudo editorial. `snapshot:verify` e
+`snapshot:restore -- --dry-run` validam o pacote sem banco. O
+[guia do snapshot](../src/imports/snapshot/README.md) contem os comandos PowerShell
+para testar em um clone novo, consultar o ID do Admin e confirmar `noOp: true` na
+segunda execucao. Os checkpoints da restauracao ficam fora do Git.
+
+Esse recurso transporta apenas o conteudo editorial definido na MIR-013. Ele nao
+transfere usuarios, credenciais, logs de auditoria ou todo o historico de
+versoes. Para homologacao e producao, ainda e necessaria uma baseline completa
+de migrations do schema PostgreSQL; o snapshot nao a substitui.
 
 ## Dados existentes e ambientes compartilhados
 
@@ -42,7 +60,8 @@ Antes de uma transicao com dados persistidos:
 3. Prepare e teste uma transferencia de dados especifica para a base: preserve
    IDs e relacionamentos, Globals, usuarios, roles, drafts, versoes e metadados
    de midia; copie os arquivos e ajuste as sequences de IDs no destino.
-   O repositorio nao fornece esse conversor.
+   O repositorio nao fornece um conversor completo de SQLite para PostgreSQL;
+   o snapshot editorial acima parte de uma origem Payload ja preparada.
 4. Compare contagens e referencias e valide autenticacao, permissoes, Admin,
    preview, publicacao e uploads em uma copia antes de trocar a conexao.
 5. Troque `DATABASE_URI` e reinicie a aplicacao. Mantenha o backup para rollback;

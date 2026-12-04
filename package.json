@@ -16,7 +16,10 @@
     "seed:first-admin": "payload run src/seeds/create-first-admin.ts",
     "seed:dev-admin": "payload run src/seeds/create-dev-admin.ts",
     "import:wordpress": "node --import ./src/seeds/patch-os-userinfo.mjs --import tsx src/imports/wordpress/run.ts",
-    "import:wordpress:all": "node --import ./src/seeds/patch-os-userinfo.mjs --import tsx src/imports/wordpress/all.ts"
+    "import:wordpress:all": "node --import ./src/seeds/patch-os-userinfo.mjs --import tsx src/imports/wordpress/all.ts",
+    "snapshot:export": "node --import ./src/seeds/patch-os-userinfo.mjs --import tsx src/imports/snapshot/run.ts export",
+    "snapshot:verify": "node --import ./src/seeds/patch-os-userinfo.mjs --import tsx src/imports/snapshot/run.ts verify",
+    "snapshot:restore": "node --import ./src/seeds/patch-os-userinfo.mjs --import tsx src/imports/snapshot/run.ts restore"
   },
   "dependencies": {
     "@payloadcms/db-postgres": "3.88.0",

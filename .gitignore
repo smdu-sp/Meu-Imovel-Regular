@@ -57,3 +57,4 @@ next-env.d.ts
 
 # Local WordPress import checkpoints
 /.local/wordpress-import/
+/.local/payload-snapshot-state/

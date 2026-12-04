@@ -1,0 +1,1427 @@
+[
+  {
+    "data": {
+      "alt": "Meu Imóvel Regular — marca sobre panorama da cidade",
+      "caption": null,
+      "editingMetadata": null,
+      "filename": "capa_home_1920px_70dpi-1.jpg",
+      "filesize": 159021,
+      "focalPoint": {
+        "x": null,
+        "y": null
+      },
+      "focalX": 50,
+      "focalY": 50,
+      "folder": 3,
+      "height": 430,
+      "isDerived": false,
+      "mimeType": "image/jpeg",
+      "parentMedia": null,
+      "title": "Capa Meu Imóvel Regular",
+      "usage": "content",
+      "width": 1920
+    },
+    "file": "media/capa_home_1920px_70dpi-1.jpg",
+    "id": 1
+  },
+  {
+    "data": {
+      "alt": "Acessar o Portal de Licenciamento",
+      "caption": null,
+      "editingMetadata": null,
+      "filename": "botão-portal-de-licenciamento-01-1-scaled-1.jpg",
+      "filesize": 31086,
+      "focalPoint": {
+        "x": null,
+        "y": null
+      },
+      "focalX": 50,
+      "focalY": 50,
+      "folder": 3,
+      "height": 107,
+      "isDerived": false,
+      "mimeType": "image/jpeg",
+      "parentMedia": null,
+      "title": "Portal de Licenciamento",
+      "usage": "content",
+      "width": 2560
+    },
+    "file": "media/botão-portal-de-licenciamento-01-1-scaled-1.jpg",
+    "id": 2
+  },
+  {
+    "data": {
+      "alt": "Imagem de apresentação da Regularização Automática",
+      "caption": null,
+      "editingMetadata": null,
+      "filename": "foto-alberto-simon-archdaily_1200px_70dpi-1.jpg",
+      "filesize": 100777,
+      "focalPoint": {
+        "x": null,
+        "y": null
+      },
+      "focalX": 50,
+      "focalY": 50,
+      "folder": 3,
+      "height": 800,
+      "isDerived": false,
+      "mimeType": "image/jpeg",
+      "parentMedia": null,
+      "title": "Regularização Automática",
+      "usage": "content",
+      "width": 1200
+    },
+    "file": "media/foto-alberto-simon-archdaily_1200px_70dpi-1.jpg",
+    "id": 3
+  },
+  {
+    "data": {
+      "alt": "Imagem de apresentação da Regularização Declaratória Simplificada",
+      "caption": null,
+      "editingMetadata": null,
+      "filename": "declaratoria-simplificada-1.jpg",
+      "filesize": 71773,
+      "focalPoint": {
+        "x": null,
+        "y": null
+      },
+      "focalX": 50,
+      "focalY": 50,
+      "folder": 3,
+      "height": 800,
+      "isDerived": false,
+      "mimeType": "image/jpeg",
+      "parentMedia": null,
+      "title": "Regularização Declaratória Simplificada",
+      "usage": "content",
+      "width": 1200
+    },
+    "file": "media/declaratoria-simplificada-1.jpg",
+    "id": 4
+  },
+  {
+    "data": {
+      "alt": "Imagem de apresentação da Regularização Declaratória",
+      "caption": null,
+      "editingMetadata": null,
+      "filename": "jonathan-borba-gXHHHNdKDq4-unsplash-e1572461153169-1.jpg",
+      "filesize": 86128,
+      "focalPoint": {
+        "x": null,
+        "y": null
+      },
+      "focalX": 50,
+      "focalY": 50,
+      "folder": 3,
+      "height": 733,
+      "isDerived": false,
+      "mimeType": "image/jpeg",
+      "parentMedia": null,
+      "title": "Regularização Declaratória",
+      "usage": "content",
+      "width": 960
+    },
+    "file": "media/jonathan-borba-gXHHHNdKDq4-unsplash-e1572461153169-1.jpg",
+    "id": 5
+  },
+  {
+    "data": {
+      "alt": "Imagem de apresentação da Regularização Comum",
+      "caption": null,
+      "editingMetadata": null,
+      "filename": "sergio-souza-shopping_1200px_70dpi-e1572617761282-1.jpg",
+      "filesize": 104860,
+      "focalPoint": {
+        "x": null,
+        "y": null
+      },
+      "focalX": 50,
+      "focalY": 50,
+      "folder": 3,
+      "height": 900,
+      "isDerived": false,
+      "mimeType": "image/jpeg",
+      "parentMedia": null,
+      "title": "Regularização Comum",
+      "usage": "content",
+      "width": 1200
+    },
+    "file": "media/sergio-souza-shopping_1200px_70dpi-e1572617761282-1.jpg",
+    "id": 6
+  },
+  {
+    "data": {
+      "alt": "Benefícios de regularizar o imóvel",
+      "caption": null,
+      "editingMetadata": null,
+      "filename": "bt_beneficios_2-2.jpg",
+      "filesize": 66574,
+      "focalPoint": {
+        "x": null,
+        "y": null
+      },
+      "focalX": 50,
+      "focalY": 50,
+      "folder": 3,
+      "height": 406,
+      "isDerived": false,
+      "mimeType": "image/jpeg",
+      "parentMedia": null,
+      "title": "Benefícios",
+      "usage": "content",
+      "width": 406
+    },
+    "file": "media/bt_beneficios_2-2.jpg",
+    "id": 7
+  },
+  {
+    "data": {
+      "alt": "Dúvidas sobre a regularização",
+      "caption": null,
+      "editingMetadata": null,
+      "filename": "bt_duvidas-3.jpg",
+      "filesize": 38592,
+      "focalPoint": {
+        "x": null,
+        "y": null
+      },
+      "focalX": 50,
+      "focalY": 50,
+      "folder": 3,
+      "height": 406,
+      "isDerived": false,
+      "mimeType": "image/jpeg",
+      "parentMedia": null,
+      "title": "Dúvidas frequentes",
+      "usage": "content",
+      "width": 406
+    },
+    "file": "media/bt_duvidas-3.jpg",
+    "id": 8
+  },
+  {
+    "data": {
+      "alt": "Consultar orientações sobre a situação do imóvel",
+      "caption": null,
+      "editingMetadata": null,
+      "filename": "bt_situacao-3.jpg",
+      "filesize": 33312,
+      "focalPoint": {
+        "x": null,
+        "y": null
+      },
+      "focalX": 50,
+      "focalY": 50,
+      "folder": 3,
+      "height": 406,
+      "isDerived": false,
+      "mimeType": "image/jpeg",
+      "parentMedia": null,
+      "title": "Situação do imóvel",
+      "usage": "content",
+      "width": 406
+    },
+    "file": "media/bt_situacao-3.jpg",
+    "id": 9
+  },
+  {
+    "data": {
+      "alt": "",
+      "caption": null,
+      "editingMetadata": null,
+      "filename": "MANUAL-01-COMO-PREENCHER-O-REQUERIMENTO-v032023-1.pdf",
+      "filesize": 1475867,
+      "focalPoint": {
+        "x": null,
+        "y": null
+      },
+      "focalX": null,
+      "focalY": null,
+      "folder": 4,
+      "height": null,
+      "isDerived": false,
+      "mimeType": "application/pdf",
+      "parentMedia": null,
+      "title": "Passo a passo",
+      "usage": "document",
+      "width": null
+    },
+    "file": "media/MANUAL-01-COMO-PREENCHER-O-REQUERIMENTO-v032023-1.pdf",
+    "id": 10
+  },
+  {
+    "data": {
+      "alt": "",
+      "caption": null,
+      "editingMetadata": null,
+      "filename": "MANUAL-DE-APRESENTAÇÃO-DE-PEÇAS-GRAFICAS-16-03-2021.pdf",
+      "filesize": 1241517,
+      "focalPoint": {
+        "x": null,
+        "y": null
+      },
+      "focalX": null,
+      "focalY": null,
+      "folder": 4,
+      "height": null,
+      "isDerived": false,
+      "mimeType": "application/pdf",
+      "parentMedia": null,
+      "title": "Peças Gráficas",
+      "usage": "document",
+      "width": null
+    },
+    "file": "media/MANUAL-DE-APRESENTAÇÃO-DE-PEÇAS-GRAFICAS-16-03-2021.pdf",
+    "id": 11
+  },
+  {
+    "data": {
+      "alt": "",
+      "caption": null,
+      "editingMetadata": null,
+      "filename": "MANUAL-COMO-REALIZAR-OS-ACEITES-Jun2021-1.pdf",
+      "filesize": 1005383,
+      "focalPoint": {
+        "x": null,
+        "y": null
+      },
+      "focalX": null,
+      "focalY": null,
+      "folder": 4,
+      "height": null,
+      "isDerived": false,
+      "mimeType": "application/pdf",
+      "parentMedia": null,
+      "title": "Como realizar o aceite",
+      "usage": "document",
+      "width": null
+    },
+    "file": "media/MANUAL-COMO-REALIZAR-OS-ACEITES-Jun2021-1.pdf",
+    "id": 12
+  },
+  {
+    "data": {
+      "alt": "",
+      "caption": null,
+      "editingMetadata": null,
+      "filename": "MANUAL-COMO-EMITIR-DTCO-E-GUIA-DE-PAGAMENTO-Jun2021-1.pdf",
+      "filesize": 693981,
+      "focalPoint": {
+        "x": null,
+        "y": null
+      },
+      "focalX": null,
+      "focalY": null,
+      "folder": 4,
+      "height": null,
+      "isDerived": false,
+      "mimeType": "application/pdf",
+      "parentMedia": null,
+      "title": "DTCO e Guia de Pagamento",
+      "usage": "document",
+      "width": null
+    },
+    "file": "media/MANUAL-COMO-EMITIR-DTCO-E-GUIA-DE-PAGAMENTO-Jun2021-1.pdf",
+    "id": 13
+  },
+  {
+    "data": {
+      "alt": "",
+      "caption": null,
+      "editingMetadata": null,
+      "filename": "MANUAL-04-COMO-ACOMPANHAR-O-PROCESSO-v082021-1.pdf",
+      "filesize": 499339,
+      "focalPoint": {
+        "x": null,
+        "y": null
+      },
+      "focalX": null,
+      "focalY": null,
+      "folder": 4,
+      "height": null,
+      "isDerived": false,
+      "mimeType": "application/pdf",
+      "parentMedia": null,
+      "title": "Acompanhar Processo",
+      "usage": "document",
+      "width": null
+    },
+    "file": "media/MANUAL-04-COMO-ACOMPANHAR-O-PROCESSO-v082021-1.pdf",
+    "id": 14
+  },
+  {
+    "data": {
+      "alt": "",
+      "caption": null,
+      "editingMetadata": null,
+      "filename": "MANUAL-06-COMO-ATENDER-O-COMUNIQUE-SE-v092022-1.pdf",
+      "filesize": 754482,
+      "focalPoint": {
+        "x": null,
+        "y": null
+      },
+      "focalX": null,
+      "focalY": null,
+      "folder": 4,
+      "height": null,
+      "isDerived": false,
+      "mimeType": "application/pdf",
+      "parentMedia": null,
+      "title": "Comunique-se",
+      "usage": "document",
+      "width": null
+    },
+    "file": "media/MANUAL-06-COMO-ATENDER-O-COMUNIQUE-SE-v092022-1.pdf",
+    "id": 15
+  },
+  {
+    "data": {
+      "alt": "",
+      "caption": null,
+      "editingMetadata": null,
+      "filename": "MANUAL-07-COMO-SOLICITAR-APOSTILAMENTO-v271022-1.pdf",
+      "filesize": 640067,
+      "focalPoint": {
+        "x": null,
+        "y": null
+      },
+      "focalX": null,
+      "focalY": null,
+      "folder": 4,
+      "height": null,
+      "isDerived": false,
+      "mimeType": "application/pdf",
+      "parentMedia": null,
+      "title": "Solicitar Apostilamento",
+      "usage": "document",
+      "width": null
+    },
+    "file": "media/MANUAL-07-COMO-SOLICITAR-APOSTILAMENTO-v271022-1.pdf",
+    "id": 16
+  },
+  {
+    "data": {
+      "alt": "",
+      "caption": null,
+      "editingMetadata": null,
+      "filename": "MANUAL-05-COMO-SOLICITAR-RECURSO-v082021-1.pdf",
+      "filesize": 621595,
+      "focalPoint": {
+        "x": null,
+        "y": null
+      },
+      "focalX": null,
+      "focalY": null,
+      "folder": 4,
+      "height": null,
+      "isDerived": false,
+      "mimeType": "application/pdf",
+      "parentMedia": null,
+      "title": "Solicitar Recurso",
+      "usage": "document",
+      "width": null
+    },
+    "file": "media/MANUAL-05-COMO-SOLICITAR-RECURSO-v082021-1.pdf",
+    "id": 17
+  },
+  {
+    "data": {
+      "alt": "Capa da Cartilha Entenda a nova Lei de Regularização de Edificações",
+      "caption": null,
+      "editingMetadata": null,
+      "filename": "capa-cartilha-meuimovelregular-2-scaled-1.jpg",
+      "filesize": 187461,
+      "focalPoint": {
+        "x": null,
+        "y": null
+      },
+      "focalX": 50,
+      "focalY": 50,
+      "folder": 6,
+      "height": 573,
+      "isDerived": false,
+      "mimeType": "image/jpeg",
+      "parentMedia": null,
+      "title": "Capa da Cartilha de Regularização de Edificações",
+      "usage": "content",
+      "width": 2560
+    },
+    "file": "media/capa-cartilha-meuimovelregular-2-scaled-1.jpg",
+    "id": 18
+  },
+  {
+    "data": {
+      "alt": "",
+      "caption": null,
+      "editingMetadata": null,
+      "filename": "Cartilha_Lei_de_Regularização-1.pdf",
+      "filesize": 4676839,
+      "focalPoint": {
+        "x": null,
+        "y": null
+      },
+      "focalX": null,
+      "focalY": null,
+      "folder": 7,
+      "height": null,
+      "isDerived": false,
+      "mimeType": "application/pdf",
+      "parentMedia": null,
+      "title": "Cartilha — Entenda a Lei de Regularização de Edificações",
+      "usage": "document",
+      "width": null
+    },
+    "file": "media/Cartilha_Lei_de_Regularização-1.pdf",
+    "id": 19
+  },
+  {
+    "data": {
+      "alt": "Capa da seção Como saber a situação do meu imóvel",
+      "caption": null,
+      "editingMetadata": null,
+      "filename": "capa_situação_1920px_70dpi-2.jpg",
+      "filesize": 387540,
+      "focalPoint": {
+        "x": null,
+        "y": null
+      },
+      "focalX": 50,
+      "focalY": 50,
+      "folder": 9,
+      "height": 430,
+      "isDerived": false,
+      "mimeType": "image/jpeg",
+      "parentMedia": null,
+      "title": "Capa Situação do Imóvel",
+      "usage": "content",
+      "width": 1920
+    },
+    "file": "media/capa_situação_1920px_70dpi-2.jpg",
+    "id": 20
+  },
+  {
+    "data": {
+      "alt": "Tela ilustrativa da consulta ao CEDI pelo número do contribuinte (SQL)",
+      "caption": null,
+      "editingMetadata": null,
+      "filename": "mockup-CEDI-1.png",
+      "filesize": 68998,
+      "focalPoint": {
+        "x": null,
+        "y": null
+      },
+      "focalX": 50,
+      "focalY": 50,
+      "folder": 9,
+      "height": 616,
+      "isDerived": false,
+      "mimeType": "image/png",
+      "parentMedia": null,
+      "title": "Mockup da Consulta ao CEDI",
+      "usage": "content",
+      "width": 900
+    },
+    "file": "media/mockup-CEDI-1.png",
+    "id": 21
+  },
+  {
+    "data": {
+      "alt": "Benefícios de regularizar o imóvel — capa da página",
+      "caption": null,
+      "editingMetadata": null,
+      "filename": "capa_benefícios_1920px_70dpi-1.jpg",
+      "filesize": 422632,
+      "focalPoint": {
+        "x": null,
+        "y": null
+      },
+      "focalX": 50,
+      "focalY": 50,
+      "folder": 11,
+      "height": 430,
+      "isDerived": false,
+      "mimeType": "image/jpeg",
+      "parentMedia": null,
+      "title": "Capa Benefícios de Regularizar",
+      "usage": "content",
+      "width": 1920
+    },
+    "file": "media/capa_benefícios_1920px_70dpi-1.jpg",
+    "id": 22
+  },
+  {
+    "data": {
+      "alt": "Imagem de apresentação dos benefícios para a cidade",
+      "caption": null,
+      "editingMetadata": null,
+      "filename": "sergio-souza-IpvSreCKPrc-unsplash_1200px_70dpi-1.jpg",
+      "filesize": 229719,
+      "focalPoint": {
+        "x": null,
+        "y": null
+      },
+      "focalX": 50,
+      "focalY": 50,
+      "folder": 11,
+      "height": 675,
+      "isDerived": false,
+      "mimeType": "image/jpeg",
+      "parentMedia": null,
+      "title": "Benefícios para a Cidade",
+      "usage": "content",
+      "width": 1200
+    },
+    "file": "media/sergio-souza-IpvSreCKPrc-unsplash_1200px_70dpi-1.jpg",
+    "id": 23
+  },
+  {
+    "data": {
+      "alt": "Imagem de apresentação dos benefícios para o empreendedor e comerciante",
+      "caption": null,
+      "editingMetadata": null,
+      "filename": "2580807_1200px_70dpi-1.jpg",
+      "filesize": 159444,
+      "focalPoint": {
+        "x": null,
+        "y": null
+      },
+      "focalX": 50,
+      "focalY": 50,
+      "folder": 11,
+      "height": 801,
+      "isDerived": false,
+      "mimeType": "image/jpeg",
+      "parentMedia": null,
+      "title": "Benefícios Empreendedor",
+      "usage": "content",
+      "width": 1200
+    },
+    "file": "media/2580807_1200px_70dpi-1.jpg",
+    "id": 24
+  },
+  {
+    "data": {
+      "alt": "Imagem de apresentação dos benefícios para imóveis institucionais",
+      "caption": null,
+      "editingMetadata": null,
+      "filename": "eduardo-dutra-UsAHeWZcrnA-unsplash-e1571000451555-1.jpg",
+      "filesize": 569184,
+      "focalPoint": {
+        "x": null,
+        "y": null
+      },
+      "focalX": 50,
+      "focalY": 50,
+      "folder": 11,
+      "height": 1271,
+      "isDerived": false,
+      "mimeType": "image/jpeg",
+      "parentMedia": null,
+      "title": "Benefícios Institucional",
+      "usage": "content",
+      "width": 1900
+    },
+    "file": "media/eduardo-dutra-UsAHeWZcrnA-unsplash-e1571000451555-1.jpg",
+    "id": 25
+  },
+  {
+    "data": {
+      "alt": "Banner Regularização Automática",
+      "caption": null,
+      "editingMetadata": null,
+      "filename": "capa_reg_comum_1200px_70dpi-3.jpg",
+      "filesize": 99482,
+      "focalPoint": {
+        "x": null,
+        "y": null
+      },
+      "focalX": 50,
+      "focalY": 50,
+      "folder": 14,
+      "height": 269,
+      "isDerived": false,
+      "mimeType": "image/jpeg",
+      "parentMedia": null,
+      "title": "Banner Regularização Automática",
+      "usage": "content",
+      "width": 1200
+    },
+    "file": "media/capa_reg_comum_1200px_70dpi-3.jpg",
+    "id": 26
+  },
+  {
+    "data": {
+      "alt": "Tipos de uso — Regularização Automática",
+      "caption": null,
+      "editingMetadata": null,
+      "filename": "Isenção-de-IPTU__automática_isenção-de-IPTU_automática-1.png",
+      "filesize": 18356,
+      "focalPoint": {
+        "x": null,
+        "y": null
+      },
+      "focalX": 50,
+      "focalY": 50,
+      "folder": 14,
+      "height": 301,
+      "isDerived": false,
+      "mimeType": "image/png",
+      "parentMedia": null,
+      "title": "Tipos de uso — Regularização Automática",
+      "usage": "content",
+      "width": 801
+    },
+    "file": "media/Isenção-de-IPTU__automática_isenção-de-IPTU_automática-1.png",
+    "id": 27
+  },
+  {
+    "data": {
+      "alt": "Exigências — Regularização Automática",
+      "caption": null,
+      "editingMetadata": null,
+      "filename": "Isenção-de-IPTU__automática_isenção-de-IPTU_isenção-de-IPTU-1.png",
+      "filesize": 12045,
+      "focalPoint": {
+        "x": null,
+        "y": null
+      },
+      "focalX": 50,
+      "focalY": 50,
+      "folder": 14,
+      "height": 256,
+      "isDerived": false,
+      "mimeType": "image/png",
+      "parentMedia": null,
+      "title": "Exigências — Regularização Automática",
+      "usage": "content",
+      "width": 801
+    },
+    "file": "media/Isenção-de-IPTU__automática_isenção-de-IPTU_isenção-de-IPTU-1.png",
+    "id": 28
+  },
+  {
+    "data": {
+      "alt": "Impedimentos — Regularização Automática",
+      "caption": null,
+      "editingMetadata": null,
+      "filename": "Isenção-de-IPTU__automática_isenção-de-IPTU_impedimentos_impedimentos-1.png",
+      "filesize": 21116,
+      "focalPoint": {
+        "x": null,
+        "y": null
+      },
+      "focalX": 50,
+      "focalY": 50,
+      "folder": 14,
+      "height": 576,
+      "isDerived": false,
+      "mimeType": "image/png",
+      "parentMedia": null,
+      "title": "Impedimentos — Regularização Automática",
+      "usage": "content",
+      "width": 801
+    },
+    "file": "media/Isenção-de-IPTU__automática_isenção-de-IPTU_impedimentos_impedimentos-1.png",
+    "id": 29
+  },
+  {
+    "data": {
+      "alt": "Fluxo de obtenção do certificado",
+      "caption": null,
+      "editingMetadata": null,
+      "filename": "pag.comum_como-obter-o-certificado-04-05-5.jpg",
+      "filesize": 9218,
+      "focalPoint": {
+        "x": null,
+        "y": null
+      },
+      "focalX": 50,
+      "focalY": 50,
+      "folder": 14,
+      "height": 130,
+      "isDerived": false,
+      "mimeType": "image/jpeg",
+      "parentMedia": null,
+      "title": "Fluxo de obtenção do certificado",
+      "usage": "content",
+      "width": 841
+    },
+    "file": "media/pag.comum_como-obter-o-certificado-04-05-5.jpg",
+    "id": 30
+  },
+  {
+    "data": {
+      "alt": "Banner Regularização Declaratória Simplificada",
+      "caption": null,
+      "editingMetadata": null,
+      "filename": "declaratoria-simplificada-banner-1.jpg",
+      "filesize": 36339,
+      "focalPoint": {
+        "x": null,
+        "y": null
+      },
+      "focalX": 50,
+      "focalY": 50,
+      "folder": 17,
+      "height": 269,
+      "isDerived": false,
+      "mimeType": "image/jpeg",
+      "parentMedia": null,
+      "title": "Banner Regularização Declaratória Simplificada",
+      "usage": "content",
+      "width": 1200
+    },
+    "file": "media/declaratoria-simplificada-banner-1.jpg",
+    "id": 31
+  },
+  {
+    "data": {
+      "alt": "Tipos de uso — Declaratória Simplificada",
+      "caption": null,
+      "editingMetadata": null,
+      "filename": "Declaratória-Simplificada_tipo-de-uso-1.png",
+      "filesize": 25541,
+      "focalPoint": {
+        "x": null,
+        "y": null
+      },
+      "focalX": 50,
+      "focalY": 50,
+      "folder": 17,
+      "height": 419,
+      "isDerived": false,
+      "mimeType": "image/png",
+      "parentMedia": null,
+      "title": "Tipos de uso — Declaratória Simplificada",
+      "usage": "content",
+      "width": 801
+    },
+    "file": "media/Declaratória-Simplificada_tipo-de-uso-1.png",
+    "id": 32
+  },
+  {
+    "data": {
+      "alt": "Exigências — Declaratória Simplificada",
+      "caption": null,
+      "editingMetadata": null,
+      "filename": "Declaratória-Simplificada_exigências-1.png",
+      "filesize": 6657,
+      "focalPoint": {
+        "x": null,
+        "y": null
+      },
+      "focalX": 50,
+      "focalY": 50,
+      "folder": 17,
+      "height": 256,
+      "isDerived": false,
+      "mimeType": "image/png",
+      "parentMedia": null,
+      "title": "Exigências — Declaratória Simplificada",
+      "usage": "content",
+      "width": 801
+    },
+    "file": "media/Declaratória-Simplificada_exigências-1.png",
+    "id": 33
+  },
+  {
+    "data": {
+      "alt": "Impedimentos — Declaratória Simplificada",
+      "caption": null,
+      "editingMetadata": null,
+      "filename": "Declaratória-Simplificada_impedimentos-1.png",
+      "filesize": 19180,
+      "focalPoint": {
+        "x": null,
+        "y": null
+      },
+      "focalX": 50,
+      "focalY": 50,
+      "folder": 17,
+      "height": 576,
+      "isDerived": false,
+      "mimeType": "image/png",
+      "parentMedia": null,
+      "title": "Impedimentos — Declaratória Simplificada",
+      "usage": "content",
+      "width": 801
+    },
+    "file": "media/Declaratória-Simplificada_impedimentos-1.png",
+    "id": 34
+  },
+  {
+    "data": {
+      "alt": "Capa — Regularização Declaratória",
+      "caption": null,
+      "editingMetadata": null,
+      "filename": "capa_reg-declaratória_1200px_70dpi-1.jpg",
+      "filesize": 99977,
+      "focalPoint": {
+        "x": null,
+        "y": null
+      },
+      "focalX": 50,
+      "focalY": 50,
+      "folder": 20,
+      "height": 269,
+      "isDerived": false,
+      "mimeType": "image/jpeg",
+      "parentMedia": null,
+      "title": "Capa — Regularização Declaratória",
+      "usage": "content",
+      "width": 1200
+    },
+    "file": "media/capa_reg-declaratória_1200px_70dpi-1.jpg",
+    "id": 35
+  },
+  {
+    "data": {
+      "alt": "Tipos de uso — Regularização Declaratória",
+      "caption": null,
+      "editingMetadata": null,
+      "filename": "Declaratória_tipo-de-uso-1.jpg",
+      "filesize": 39896,
+      "focalPoint": {
+        "x": null,
+        "y": null
+      },
+      "focalX": 50,
+      "focalY": 50,
+      "folder": 20,
+      "height": 890,
+      "isDerived": false,
+      "mimeType": "image/jpeg",
+      "parentMedia": null,
+      "title": "Tipos de uso — Regularização Declaratória",
+      "usage": "content",
+      "width": 801
+    },
+    "file": "media/Declaratória_tipo-de-uso-1.jpg",
+    "id": 36
+  },
+  {
+    "data": {
+      "alt": "Exigências — Regularização Declaratória",
+      "caption": null,
+      "editingMetadata": null,
+      "filename": "Declaratória_exigências-1.jpg",
+      "filesize": 8986,
+      "focalPoint": {
+        "x": null,
+        "y": null
+      },
+      "focalX": 50,
+      "focalY": 50,
+      "folder": 20,
+      "height": 256,
+      "isDerived": false,
+      "mimeType": "image/jpeg",
+      "parentMedia": null,
+      "title": "Exigências — Regularização Declaratória",
+      "usage": "content",
+      "width": 801
+    },
+    "file": "media/Declaratória_exigências-1.jpg",
+    "id": 37
+  },
+  {
+    "data": {
+      "alt": "Anuências — Regularização Declaratória",
+      "caption": null,
+      "editingMetadata": null,
+      "filename": "Declaratória_anuências-4.jpg",
+      "filesize": 208066,
+      "focalPoint": {
+        "x": null,
+        "y": null
+      },
+      "focalX": 50,
+      "focalY": 50,
+      "folder": 20,
+      "height": 803,
+      "isDerived": false,
+      "mimeType": "image/jpeg",
+      "parentMedia": null,
+      "title": "Anuências — Regularização Declaratória",
+      "usage": "content",
+      "width": 801
+    },
+    "file": "media/Declaratória_anuências-4.jpg",
+    "id": 38
+  },
+  {
+    "data": {
+      "alt": "Impedimentos — Regularização Declaratória",
+      "caption": null,
+      "editingMetadata": null,
+      "filename": "Declaratória_impedimentos-1.jpg",
+      "filesize": 127787,
+      "focalPoint": {
+        "x": null,
+        "y": null
+      },
+      "focalX": 50,
+      "focalY": 50,
+      "folder": 20,
+      "height": 576,
+      "isDerived": false,
+      "mimeType": "image/jpeg",
+      "parentMedia": null,
+      "title": "Impedimentos — Regularização Declaratória",
+      "usage": "content",
+      "width": 801
+    },
+    "file": "media/Declaratória_impedimentos-1.jpg",
+    "id": 39
+  },
+  {
+    "data": {
+      "alt": "Outorga Onerosa — Regularização Declaratória",
+      "caption": null,
+      "editingMetadata": null,
+      "filename": "Declaratória_outorga-onerosa-2.jpg",
+      "filesize": 167908,
+      "focalPoint": {
+        "x": null,
+        "y": null
+      },
+      "focalX": 50,
+      "focalY": 50,
+      "folder": 20,
+      "height": 503,
+      "isDerived": false,
+      "mimeType": "image/jpeg",
+      "parentMedia": null,
+      "title": "Outorga Onerosa — Regularização Declaratória",
+      "usage": "content",
+      "width": 801
+    },
+    "file": "media/Declaratória_outorga-onerosa-2.jpg",
+    "id": 40
+  },
+  {
+    "data": {
+      "alt": "Cálculo da Outorga Onerosa — Regularização Declaratória",
+      "caption": null,
+      "editingMetadata": null,
+      "filename": "Declaratória_Outorga-Onerosa-3.jpg",
+      "filesize": 341934,
+      "focalPoint": {
+        "x": null,
+        "y": null
+      },
+      "focalX": 50,
+      "focalY": 50,
+      "folder": 20,
+      "height": 796,
+      "isDerived": false,
+      "mimeType": "image/jpeg",
+      "parentMedia": null,
+      "title": "Cálculo da Outorga Onerosa — Regularização Declaratória",
+      "usage": "content",
+      "width": 1667
+    },
+    "file": "media/Declaratória_Outorga-Onerosa-3.jpg",
+    "id": 41
+  },
+  {
+    "data": {
+      "alt": "Capa — Regularização Comum",
+      "caption": null,
+      "editingMetadata": null,
+      "filename": "capa_reg_comum_1200px_70dpi-4.jpg",
+      "filesize": 139584,
+      "focalPoint": {
+        "x": null,
+        "y": null
+      },
+      "focalX": 50,
+      "focalY": 50,
+      "folder": 23,
+      "height": 269,
+      "isDerived": false,
+      "mimeType": "image/jpeg",
+      "parentMedia": null,
+      "title": "Capa — Regularização Comum",
+      "usage": "content",
+      "width": 1200
+    },
+    "file": "media/capa_reg_comum_1200px_70dpi-4.jpg",
+    "id": 42
+  },
+  {
+    "data": {
+      "alt": "Tipos de uso — Regularização Comum",
+      "caption": null,
+      "editingMetadata": null,
+      "filename": "Comum_tipo-de-uso-1.jpg",
+      "filesize": 272074,
+      "focalPoint": {
+        "x": null,
+        "y": null
+      },
+      "focalX": 50,
+      "focalY": 50,
+      "folder": 23,
+      "height": 712,
+      "isDerived": false,
+      "mimeType": "image/jpeg",
+      "parentMedia": null,
+      "title": "Tipos de uso — Regularização Comum",
+      "usage": "content",
+      "width": 801
+    },
+    "file": "media/Comum_tipo-de-uso-1.jpg",
+    "id": 43
+  },
+  {
+    "data": {
+      "alt": "Anuências — Regularização Comum",
+      "caption": null,
+      "editingMetadata": null,
+      "filename": "Comum_anuências-1.jpg",
+      "filesize": 213237,
+      "focalPoint": {
+        "x": null,
+        "y": null
+      },
+      "focalX": 50,
+      "focalY": 50,
+      "folder": 23,
+      "height": 803,
+      "isDerived": false,
+      "mimeType": "image/jpeg",
+      "parentMedia": null,
+      "title": "Anuências — Regularização Comum",
+      "usage": "content",
+      "width": 801
+    },
+    "file": "media/Comum_anuências-1.jpg",
+    "id": 44
+  },
+  {
+    "data": {
+      "alt": "Impedimentos — Regularização Comum",
+      "caption": null,
+      "editingMetadata": null,
+      "filename": "Comum_impedimentos-1.jpg",
+      "filesize": 17401,
+      "focalPoint": {
+        "x": null,
+        "y": null
+      },
+      "focalX": 50,
+      "focalY": 50,
+      "folder": 23,
+      "height": 373,
+      "isDerived": false,
+      "mimeType": "image/jpeg",
+      "parentMedia": null,
+      "title": "Impedimentos — Regularização Comum",
+      "usage": "content",
+      "width": 801
+    },
+    "file": "media/Comum_impedimentos-1.jpg",
+    "id": 45
+  },
+  {
+    "data": {
+      "alt": "Entenda a Lei — capa da página",
+      "caption": null,
+      "editingMetadata": null,
+      "filename": "capa_Entenda-a-lei_1920px_70dpi-1.jpg",
+      "filesize": 406479,
+      "focalPoint": {
+        "x": null,
+        "y": null
+      },
+      "focalX": 50,
+      "focalY": 50,
+      "folder": 26,
+      "height": 430,
+      "isDerived": false,
+      "mimeType": "image/jpeg",
+      "parentMedia": null,
+      "title": "Banner Entenda a Lei",
+      "usage": "content",
+      "width": 1920
+    },
+    "file": "media/capa_Entenda-a-lei_1920px_70dpi-1.jpg",
+    "id": 46
+  },
+  {
+    "data": {
+      "alt": "Imagem de apresentação da Regularização Declaratória",
+      "caption": null,
+      "editingMetadata": null,
+      "filename": "jonathan-borba-gXHHHNdKDq4-unsplash_1200px_70dpi-1.jpg",
+      "filesize": 193965,
+      "focalPoint": {
+        "x": null,
+        "y": null
+      },
+      "focalX": 50,
+      "focalY": 50,
+      "folder": 26,
+      "height": 1800,
+      "isDerived": false,
+      "mimeType": "image/jpeg",
+      "parentMedia": null,
+      "title": "Modalidade Declaratória",
+      "usage": "content",
+      "width": 1200
+    },
+    "file": "media/jonathan-borba-gXHHHNdKDq4-unsplash_1200px_70dpi-1.jpg",
+    "id": 47
+  },
+  {
+    "data": {
+      "alt": "Imagem de apresentação da Regularização Comum",
+      "caption": null,
+      "editingMetadata": null,
+      "filename": "segio-souza-shopping_800x800-1.jpg",
+      "filesize": 85200,
+      "focalPoint": {
+        "x": null,
+        "y": null
+      },
+      "focalX": 50,
+      "focalY": 50,
+      "folder": 26,
+      "height": 800,
+      "isDerived": false,
+      "mimeType": "image/jpeg",
+      "parentMedia": null,
+      "title": "Modalidade Comum",
+      "usage": "content",
+      "width": 800
+    },
+    "file": "media/segio-souza-shopping_800x800-1.jpg",
+    "id": 48
+  },
+  {
+    "data": {
+      "alt": "Banner Dúvidas Frequentes",
+      "caption": null,
+      "editingMetadata": null,
+      "filename": "capa_dúvidas_1920px_70dpi-e1572617398633-1.jpg",
+      "filesize": 190013,
+      "focalPoint": {
+        "x": null,
+        "y": null
+      },
+      "focalX": 50,
+      "focalY": 50,
+      "folder": 28,
+      "height": 430,
+      "isDerived": false,
+      "mimeType": "image/jpeg",
+      "parentMedia": null,
+      "title": "Banner Dúvidas Frequentes",
+      "usage": "content",
+      "width": 1920
+    },
+    "file": "media/capa_dúvidas_1920px_70dpi-e1572617398633-1.jpg",
+    "id": 49
+  },
+  {
+    "data": {
+      "alt": "Ilustração Dúvidas Frequentes",
+      "caption": null,
+      "editingMetadata": null,
+      "filename": "Proposta__Página-Dúvidas-Frequentes-2.png",
+      "filesize": 4026,
+      "focalPoint": {
+        "x": null,
+        "y": null
+      },
+      "focalX": 50,
+      "focalY": 50,
+      "folder": 28,
+      "height": 188,
+      "isDerived": false,
+      "mimeType": "image/png",
+      "parentMedia": null,
+      "title": "Ilustração Dúvidas Frequentes",
+      "usage": "content",
+      "width": 1920
+    },
+    "file": "media/Proposta__Página-Dúvidas-Frequentes-2.png",
+    "id": 50
+  },
+  {
+    "data": {
+      "alt": "Ícone Sala Arthur Saboya",
+      "caption": null,
+      "editingMetadata": null,
+      "filename": "bt-2.png",
+      "filesize": 64208,
+      "focalPoint": {
+        "x": null,
+        "y": null
+      },
+      "focalX": 50,
+      "focalY": 50,
+      "folder": 28,
+      "height": 406,
+      "isDerived": false,
+      "mimeType": "image/png",
+      "parentMedia": null,
+      "title": "Ícone Sala Arthur Saboya",
+      "usage": "content",
+      "width": 406
+    },
+    "file": "media/bt-2.png",
+    "id": 51
+  },
+  {
+    "data": {
+      "alt": "Suporte Técnico do Portal",
+      "caption": null,
+      "editingMetadata": null,
+      "filename": "faq-suporte-tecnico-1.png",
+      "filesize": 47916,
+      "focalPoint": {
+        "x": null,
+        "y": null
+      },
+      "focalX": 50,
+      "focalY": 50,
+      "folder": 28,
+      "height": 381,
+      "isDerived": false,
+      "mimeType": "image/png",
+      "parentMedia": null,
+      "title": "Suporte Técnico do Portal",
+      "usage": "content",
+      "width": 378
+    },
+    "file": "media/faq-suporte-tecnico-1.png",
+    "id": 52
+  },
+  {
+    "data": {
+      "alt": "Ícone Pedidos em Andamento",
+      "caption": null,
+      "editingMetadata": null,
+      "filename": "bt_arthur-saboya-2.png",
+      "filesize": 55842,
+      "focalPoint": {
+        "x": null,
+        "y": null
+      },
+      "focalX": 50,
+      "focalY": 50,
+      "folder": 28,
+      "height": 406,
+      "isDerived": false,
+      "mimeType": "image/png",
+      "parentMedia": null,
+      "title": "Ícone Pedidos em Andamento",
+      "usage": "content",
+      "width": 406
+    },
+    "file": "media/bt_arthur-saboya-2.png",
+    "id": 53
+  },
+  {
+    "data": {
+      "alt": "Ícone Central SP156",
+      "caption": null,
+      "editingMetadata": null,
+      "filename": "bt_SP156-2.png",
+      "filesize": 74505,
+      "focalPoint": {
+        "x": null,
+        "y": null
+      },
+      "focalX": 50,
+      "focalY": 50,
+      "folder": 28,
+      "height": 406,
+      "isDerived": false,
+      "mimeType": "image/png",
+      "parentMedia": null,
+      "title": "Ícone Central SP156",
+      "usage": "content",
+      "width": 406
+    },
+    "file": "media/bt_SP156-2.png",
+    "id": 54
+  },
+  {
+    "data": {
+      "alt": "Meu Imóvel Regular — Prefeitura de São Paulo",
+      "caption": null,
+      "editingMetadata": null,
+      "filename": "logo-cor-1.png",
+      "filesize": 12075,
+      "focalPoint": {
+        "x": null,
+        "y": null
+      },
+      "focalX": 50,
+      "focalY": 50,
+      "folder": 31,
+      "height": 833,
+      "isDerived": false,
+      "mimeType": "image/png",
+      "parentMedia": null,
+      "title": "Logo Meu Imóvel Regular",
+      "usage": "content",
+      "width": 833
+    },
+    "file": "media/logo-cor-1.png",
+    "id": 55
+  },
+  {
+    "data": {
+      "alt": "Logo da Secretaria Municipal de Urbanismo e Licenciamento",
+      "caption": null,
+      "editingMetadata": null,
+      "filename": "logo_smul_160-1.png",
+      "filesize": 6094,
+      "focalPoint": {
+        "x": null,
+        "y": null
+      },
+      "focalX": 50,
+      "focalY": 50,
+      "folder": 31,
+      "height": 160,
+      "isDerived": false,
+      "mimeType": "image/png",
+      "parentMedia": null,
+      "title": "Logo SMUL Licenciamento",
+      "usage": "content",
+      "width": 160
+    },
+    "file": "media/logo_smul_160-1.png",
+    "id": 56
+  },
+  {
+    "data": {
+      "alt": "Prefeitura da Cidade de São Paulo",
+      "caption": null,
+      "editingMetadata": null,
+      "filename": "PMSP_horizontal_mono_neg.png",
+      "filesize": 9005,
+      "focalPoint": {
+        "x": null,
+        "y": null
+      },
+      "focalX": 50,
+      "focalY": 50,
+      "folder": 31,
+      "height": 100,
+      "isDerived": false,
+      "mimeType": "image/png",
+      "parentMedia": null,
+      "title": "Logo Prefeitura de São Paulo",
+      "usage": "content",
+      "width": 309
+    },
+    "file": "media/PMSP_horizontal_mono_neg.png",
+    "id": 57
+  }
+]

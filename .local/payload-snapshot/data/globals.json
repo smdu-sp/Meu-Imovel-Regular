@@ -1,0 +1,129 @@
+{
+  "footer": {
+    "data": {
+      "address": "Secretaria Municipal de Urbanismo e Licenciamento\nRua São Bento, 405, Centro - CEP: 01011-100 São Paulo - SP",
+      "appearance": {
+        "colors": {
+          "accent": null,
+          "action": null,
+          "background": null,
+          "brand": null,
+          "foreground": null
+        },
+        "scheme": "inverse"
+      },
+      "email": "meuimovelregular@prefeitura.sp.gov.br",
+      "inPersonService": "Atendimento presencial na Sala Arthur Saboya: R. São Bento, 405 - Seg a sex, das 13h às 16h30.",
+      "institutionalLinks": [
+        {
+          "id": "6b12e4922d5a5d5d08aca6cf",
+          "label": "Prefeitura de São Paulo",
+          "url": "https://www.prefeitura.sp.gov.br"
+        },
+        {
+          "id": "6b12e4922d5a5d5d08aca6d0",
+          "label": "Secretaria Municipal de Urbanismo e Licenciamento",
+          "url": "https://www.prefeitura.sp.gov.br/cidade/secretarias/licenciamento/"
+        },
+        {
+          "id": "6b12e4922d5a5d5d08aca6d1",
+          "label": "Portal de Licenciamento",
+          "url": "https://portaldelicenciamento.prefeitura.sp.gov.br/"
+        },
+        {
+          "id": "6b12e4922d5a5d5d08aca6d2",
+          "label": "Central SP156",
+          "url": "https://sp156.prefeitura.sp.gov.br/"
+        }
+      ],
+      "logo": 57,
+      "logoPosition": "left",
+      "logoSize": "medium",
+      "phone": "156",
+      "secondaryLogo": null,
+      "socialLinks": [
+        {
+          "icon": "x-social",
+          "id": "6b12e4922d5a5d5d08aca6cc",
+          "label": "X",
+          "url": "https://twitter.com/urbanismopref"
+        },
+        {
+          "icon": "facebook",
+          "id": "6b12e4922d5a5d5d08aca6cd",
+          "label": "Facebook",
+          "url": "https://www.facebook.com/secretariadelicenciamento/"
+        },
+        {
+          "icon": "instagram",
+          "id": "6b12e4922d5a5d5d08aca6ce",
+          "label": "Instagram",
+          "url": "https://www.instagram.com/licenciamentosp/"
+        }
+      ],
+      "textSize": "medium"
+    },
+    "present": true
+  },
+  "header": {
+    "data": {
+      "appearance": {
+        "colors": {
+          "accent": null,
+          "action": null,
+          "background": null,
+          "brand": null,
+          "foreground": null
+        },
+        "scheme": "default"
+      },
+      "enableSearch": false,
+      "logo": 55,
+      "logoPosition": "left",
+      "logoSize": "medium",
+      "menuItems": [],
+      "navigation": [
+        {
+          "id": "6b12e4912d5a5d5d08aca6c7",
+          "label": "Entenda a Lei",
+          "page": 9
+        },
+        {
+          "id": "6b12e4912d5a5d5d08aca6c8",
+          "label": "Benefícios",
+          "page": 4
+        },
+        {
+          "id": "6b12e4912d5a5d5d08aca6c9",
+          "label": "Estou regular?",
+          "page": 3
+        },
+        {
+          "id": "6b12e4912d5a5d5d08aca6ca",
+          "label": "Dúvidas frequentes",
+          "page": 10
+        },
+        {
+          "id": "6b12e4912d5a5d5d08aca6cb",
+          "label": "Cartilha",
+          "page": 2
+        }
+      ],
+      "navigationMode": "normal",
+      "secondaryLogo": null,
+      "textSize": "medium"
+    },
+    "present": true
+  },
+  "site-settings": {
+    "data": {
+      "defaultSEO": {},
+      "officialLinks": [],
+      "theme": {
+        "colors": {},
+        "typography": {}
+      }
+    },
+    "present": false
+  }
+}

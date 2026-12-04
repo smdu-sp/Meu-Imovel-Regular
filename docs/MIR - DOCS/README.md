@@ -18,11 +18,12 @@ Documentos específicos do portal e da migração do legado WordPress para a bas
 - [MIR-010 — Importador de Regularização Comum](./specs/mir-010-importador-regularizacao-comum.md) e [guia operacional](./relatorio-specs/importadores-declaratoria-comum.md): 12 blocos, correção de legislação e reuso das mídias de Outorga. Implementado; revisão institucional pendente.
 - [MIR-011 — Importador do Cabeçalho](./specs/mir-011-importador-header.md) e [guia operacional](./relatorio-specs/importador-header.md): template de cabeçalho, dois logos, menu principal com cinco links ordenados e pasta compartilhada de identidade. Código implementado; aplicação e revisão no Admin pendentes.
 - [MIR-012 — Importador do Rodapé](./specs/mir-012-importador-footer.md) e [guia operacional](./relatorio-specs/importador-footer.md): template de rodapé, logo PMSP, contatos, endereço, redes sociais e links institucionais. Código implementado; aplicação e revisão no Admin pendentes.
+- [MIR-013 — Snapshot e restauração editorial](./specs/mir_013_snapshot_e_restaura_o_de_conte_do_traduzido_portabilidade.md) e [guia de uso](../../src/imports/snapshot/README.md): pacote versionável com páginas, globals, pastas, temas e mídias; verificação offline e restauração com checkpoint em PostgreSQL vazio. Implementado; teste em outra máquina e comparação visual ainda pendentes.
 - [Operação do importador da Home](./relatorio-specs/importador-home.md): comandos, ambiente, checkpoints, conflitos e resultados dos testes.
 - [MIR-002 — Importador de Entenda a Lei](./specs/mir-002-importador-entenda.md) e [guia operacional](./relatorio-specs/importador-entenda.md): oito blocos, cinco imagens, reuso de mídias e vídeo nativo. Código implementado; aplicação na instância e revisão manual pendentes.
 - [Contexto da base CMS](../CMS%20-%20DOCS/README.MD) e [specs da base](../CMS%20-%20DOCS/specs/README.md).
 
-Próxima etapa proposta: simular a Home e preparar o destino para aplicação/revisão do rascunho conforme o guia operacional. Os demais mapas e a importação de Globals continuam em etapas separadas.
+Para preparar uma instância nova com o conteúdo editorial já convertido, use o pacote MIR-013 e siga o guia de restauração acima. Os importadores WordPress continuam documentados para a construção ou atualização do conteúdo na origem.
 
 Os mapas de composição ficam em `mapas/`, com um documento por página.
 

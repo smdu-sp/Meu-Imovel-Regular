@@ -237,7 +237,12 @@ npm.cmd run seed:editorial
 # Importação completa do WordPress para o Payload (consulte src/imports/README.md)
 npm run import:wordpress:all -- --dry-run
 npm run import:wordpress:all -- --apply --actor-id 1 --target-label mir-local
+# Pacote editorial portátil (consulte src/imports/snapshot/README.md)
+npm.cmd run snapshot:verify
+npm.cmd run snapshot:restore -- --dry-run
 ```
+
+O pacote `.local/payload-snapshot/` pode ser versionado junto com o código e inclui cópias das mídias. Em um clone novo, use um banco PostgreSQL vazio, prepare o schema de desenvolvimento, cadastre um Admin local e execute `snapshot:restore -- --apply`. O destino não precisa do dump nem dos uploads de `old-wordpress/`. O roteiro PowerShell completo, inclusive o teste de reexecução sem duplicações, está no [guia do snapshot editorial](./src/imports/snapshot/README.md). Os checkpoints em `.local/payload-snapshot-state/` continuam fora do Git.
 
 ### Sincronização do Import Map (Admin UI)
 
