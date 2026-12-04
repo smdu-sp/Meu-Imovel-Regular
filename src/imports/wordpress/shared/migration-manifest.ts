@@ -95,6 +95,28 @@ export function targetFingerprint(uri: string) {
     ]),
   );
 }
+const transientRenameErrors = new Set(["EACCES", "EBUSY", "EPERM"]);
+export async function renameWithRetry(
+  from: string,
+  to: string,
+  move: typeof rename = rename,
+  wait: (ms: number) => Promise<void> = (ms) =>
+    new Promise((resolve) => setTimeout(resolve, ms)),
+) {
+  for (let attempt = 0; ; attempt++) {
+    try {
+      await move(from, to);
+      return;
+    } catch (error) {
+      if (
+        attempt >= 6 ||
+        !transientRenameErrors.has((error as NodeJS.ErrnoException).code || "")
+      )
+        throw error;
+      await wait(50 * 2 ** attempt);
+    }
+  }
+}
 export async function openManifest(
   directory: string,
   target: string,
@@ -134,7 +156,7 @@ export async function openManifest(
       await writeFile(tmp, JSON.stringify(state, null, 2) + "\n", {
         mode: 0o600,
       });
-      await rename(tmp, file);
+      await renameWithRetry(tmp, file);
     };
     return {
       state,

@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
-import { mkdtemp, mkdir, writeFile, symlink, rm } from "node:fs/promises";
+import { mkdtemp, mkdir, rename, writeFile, readFile, symlink, rm } from "node:fs/promises";
 import os from "node:os";
 import path from "node:path";
 import { spawnSync } from "node:child_process";
@@ -18,6 +18,7 @@ import {
   projection,
   targetFingerprint,
   openManifest,
+  renameWithRetry,
   type Doc,
 } from "./wordpress/shared/migration-manifest.ts";
 import { planHome, homeData } from "./wordpress/pages/home.ts";
@@ -135,6 +136,45 @@ test("manifest detects target mismatch, indeterminate operations and concurrent 
     targetFingerprint("postgresql://a:secret@localhost/db"),
     targetFingerprint("postgresql://b:different@localhost:5432/db"),
   );
+});
+test("manifest rename retries transient Windows errors without losing the previous checkpoint", async () => {
+  const dir = await mkdtemp(path.join(os.tmpdir(), "mir-rename-"));
+  const from = path.join(dir, "manifest.json.tmp");
+  const to = path.join(dir, "manifest.json");
+  try {
+    await writeFile(from, "new checkpoint");
+    await writeFile(to, "previous checkpoint");
+    let attempts = 0;
+    await renameWithRetry(
+      from,
+      to,
+      async (source, target) => {
+        if (++attempts < 3)
+          throw Object.assign(new Error("temporarily locked"), { code: "EPERM" });
+        await rename(source, target);
+      },
+      async () => {},
+    );
+    assert.equal(attempts, 3);
+    assert.equal(await readFile(to, "utf8"), "new checkpoint");
+
+    await writeFile(from, "another checkpoint");
+    await assert.rejects(
+      renameWithRetry(
+        from,
+        to,
+        async () => {
+          throw Object.assign(new Error("permanent failure"), { code: "EPERM" });
+        },
+        async () => {},
+      ),
+      /permanent failure/,
+    );
+    assert.equal(await readFile(to, "utf8"), "new checkpoint");
+    assert.equal(await readFile(from, "utf8"), "another checkpoint");
+  } finally {
+    await rm(dir, { recursive: true, force: true });
+  }
 });
 test("projection detects content/state changes and revision changes without depending on URL/depth", () => {
   const doc: Doc = {
