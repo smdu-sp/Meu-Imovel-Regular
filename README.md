@@ -242,7 +242,44 @@ npm.cmd run snapshot:verify
 npm.cmd run snapshot:restore -- --dry-run
 ```
 
-O pacote `.local/payload-snapshot/` pode ser versionado junto com o código e inclui cópias das mídias. Em um clone novo, use um banco PostgreSQL vazio, prepare o schema de desenvolvimento, cadastre um Admin local e execute `snapshot:restore -- --apply`. O destino não precisa do dump nem dos uploads de `old-wordpress/`. O roteiro PowerShell completo, inclusive o teste de reexecução sem duplicações, está no [guia do snapshot editorial](./src/imports/snapshot/README.md). Os checkpoints em `.local/payload-snapshot-state/` continuam fora do Git.
+O pacote `.local/payload-snapshot/` pode ser versionado junto com o código e inclui cópias das mídias. Em um clone novo, use um banco PostgreSQL vazio, prepare o schema de desenvolvimento, cadastre um Admin local e execute `snapshot:restore -- --apply`. O destino não precisa do dump nem dos uploads de `old-wordpress/`. Os checkpoints em `.local/payload-snapshot-state/` continuam fora do Git.
+
+### Testar a restauração do snapshot (PowerShell)
+
+Em um clone novo que contenha `.local/payload-snapshot/`, prepare as dependências e os arquivos de ambiente. Substitua `PAYLOAD_SECRET` em `.env` por um segredo do ambiente de teste:
+
+```powershell
+npm ci
+Copy-Item .env.example .env
+Copy-Item .env.development.local.example .env.development.local
+npm.cmd run snapshot:verify
+npm.cmd run snapshot:restore -- --dry-run
+```
+
+Crie um banco vazio. Os comandos abaixo usam o usuário, a senha e a porta padrão do `docker-compose.yml`; ajuste-os se sua configuração for diferente. Se o banco `mir_snapshot_test` já existir, escolha outro nome para manter o teste isolado:
+
+```powershell
+docker compose up -d --wait postgres
+docker compose exec -T postgres psql -U postgres -d postgres -c "CREATE DATABASE mir_snapshot_test;"
+$env:NODE_ENV = 'development'
+$env:DATABASE_URI = 'postgresql://postgres:postgres@localhost:5432/mir_snapshot_test'
+```
+
+Execute `npm.cmd run dev` nessa mesma sessão, aguarde a sincronização do schema e encerre o servidor com `Ctrl+C`. Depois, crie o administrador local e consulte seu ID:
+
+```powershell
+npm.cmd run seed:dev-admin
+docker compose exec -T postgres psql -U postgres -d mir_snapshot_test -c "SELECT id, email FROM users WHERE role = 'admin';"
+```
+
+Troque `1` pelo ID encontrado e execute o comando duas vezes. A primeira execução deve retornar `completed: true`; a segunda, `noOp: true`:
+
+```powershell
+npm.cmd run snapshot:restore -- --apply --actor-id 1 --target-label mir-test --state-dir .local/payload-snapshot-state/mir-test
+npm.cmd run snapshot:restore -- --apply --actor-id 1 --target-label mir-test --state-dir .local/payload-snapshot-state/mir-test
+```
+
+Por fim, rode `npm.cmd run dev` e confira as páginas, imagens, Header e Footer no portal e no Admin. O [guia do snapshot editorial](./src/imports/snapshot/README.md) explica como usar outro pacote, retomar uma execução interrompida e interpretar conflitos.
 
 ### Sincronização do Import Map (Admin UI)
 
